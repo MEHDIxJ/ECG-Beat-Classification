@@ -1,0 +1,32 @@
+﻿# Python environments
+.venv/
+.venv_old/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ECG datasets
+data/raw/
+data/processed/
+
+# Trained model binaries
+*.joblib
+*.pkl
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local backups and generated files
+*_copy_*.ipynb
+environment_check.ipynb
+results/final_test_predictions.npy
+gitignore

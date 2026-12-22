@@ -1,0 +1,4 @@
+Model,Mean Balanced Accuracy,Mean Abnormal F1
+Random Forest + RR,0.7441,0.5118
+AdaBoost + RR,0.8018,0.5268
+AdaBoost + nested threshold,0.757925545971791,0.5129913396702702
